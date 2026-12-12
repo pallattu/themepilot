@@ -2,7 +2,7 @@
 
 **Curated IDE-inspired color themes and typography presets for VS Code, Cursor, and Windsurf.**
 
-![ThemePilot IDEA Dark and Light Preview](https://raw.githubusercontent.com/jacob-git/themepilot/main/docs/screenshots/idea-themes-preview.png)
+![ThemePilot IDEA Dark and Light Preview](https://raw.githubusercontent.com/pallattu/themepilot/main/docs/screenshots/idea-themes-preview.png)
 
 ## Included Themes
 
