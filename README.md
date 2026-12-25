@@ -28,3 +28,9 @@ Open the Command Palette (`Cmd+Shift+P` / `Ctrl+Shift+P`):
 
 ## Also by Pallattu
 - **[ArchPilot](https://marketplace.visualstudio.com/items?itemName=Pallattu.archpilot-studio)**: Offline architecture, security, QA, upgrade planning, and AI token-cost guardrails for VS Code, Cursor, and Windsurf.
+
+## Privacy, licensing, and trademark notice
+
+- **Privacy:** ThemePilot runs locally and offline inside your editor to apply color themes, file icons, and typography presets. It collects zero telemetry and makes no external network calls.
+- **Bundled fonts:** JetBrains Mono is bundled under the SIL Open Font License 1.1 (`fonts/OFL.txt`). See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- **Trademarks:** ThemePilot is an independent, personal, noncommercial open-source project operated by Jacob George under the Pallattu name. It is not affiliated with or endorsed by JetBrains (IntelliJ IDEA, Darcula, JetBrains Mono), Apple (Xcode), Microsoft (VS Code), Cursor, or Windsurf.
